@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="https://markjoenei.github.io/gas-service-brabant-demo/main-sitemap.xsl"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>/</loc>
+		<loc>https://markjoenei.github.io/gas-service-brabant-demo/</loc>
 		<lastmod>2026-08-13T02:59:28+00:00</lastmod>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/08/Gemini_Generated_Image_f32yf0f32yf0f32y.png</image:loc>
+			<image:loc>https://markjoenei.github.io/gas-service-brabant-demo/wp-content/uploads/2026/08/Gemini_Generated_Image_f32yf0f32yf0f32y.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/08/Gemini_Generated_Image_4mqx8q4mqx8q4mqx.png</image:loc>
+			<image:loc>https://markjoenei.github.io/gas-service-brabant-demo/wp-content/uploads/2026/08/Gemini_Generated_Image_4mqx8q4mqx8q4mqx.png</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>/wp-content/uploads/2026/08/Untitled-August-13-2026-at-09.48.59.png</image:loc>
+			<image:loc>https://markjoenei.github.io/gas-service-brabant-demo/wp-content/uploads/2026/08/Untitled-August-13-2026-at-09.48.59.png</image:loc>
 		</image:image>
 	</url>
 </urlset>
